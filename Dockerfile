@@ -32,7 +32,7 @@ USER nonroot
 
 # Stage 3: Final minimal runtime image
 # hadolint ignore=DL3007
-FROM cgr.dev/chainguard/python:latest@sha256:1b04591af5f86d2919b4b065c74d34ad17f95d2fbc1d427a00d3716a9b2c1741
+FROM cgr.dev/chainguard/python:latest@sha256:ea8da0eebd0c6105286dfb7e69897f8df87cb49308dfa906ef44600b3dbe5e1f
 
 LABEL maintainer="Python IPAM"
 LABEL description="IP Address Management System built with Flask"

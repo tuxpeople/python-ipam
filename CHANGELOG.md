@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.9.5](https://github.com/tuxpeople/python-ipam/compare/v1.9.4...v1.9.5) (2026-12-12)
+
+
+### Dependencies
+
+* update image cgr.dev/chainguard/python to 0461311 ([#208](https://github.com/tuxpeople/python-ipam/issues/208)) ([08d69c8](https://github.com/tuxpeople/python-ipam/commit/08d69c8c5fa440982c23d136cb9a22703a8bca56))
+* update image cgr.dev/chainguard/python to 1b04591 ([#212](https://github.com/tuxpeople/python-ipam/issues/212)) ([bbfedeb](https://github.com/tuxpeople/python-ipam/commit/bbfedeb1af8a4251841d9c4713f5337640f88fe8))
+* update image cgr.dev/chainguard/python to 79e8f77 ([#207](https://github.com/tuxpeople/python-ipam/issues/207)) ([ad88d6c](https://github.com/tuxpeople/python-ipam/commit/ad88d6cd82aa2ee38d2ab9a2e6096bcff7e16dbb))
+* update image cgr.dev/chainguard/python to d8ff1d4 ([#210](https://github.com/tuxpeople/python-ipam/issues/210)) ([2728c43](https://github.com/tuxpeople/python-ipam/commit/2728c438c4d5beb6fa4b98e78de7fddd7fc8a514))
+* update image cgr.dev/chainguard/python to ea8da0e ([#214](https://github.com/tuxpeople/python-ipam/issues/214)) ([b4574ef](https://github.com/tuxpeople/python-ipam/commit/b4574ef0badf6e128b42bbb5fb1b9443f4292d05))
+
 ## [1.9.4](https://github.com/tuxpeople/python-ipam/compare/v1.9.3...v1.9.4) (2026-12-09)
 
 
